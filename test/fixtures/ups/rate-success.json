@@ -1,0 +1,110 @@
+{
+  "RateResponse": {
+    "Response": {
+      "ResponseStatus": {
+        "Code": "1",
+        "Description": "Success"
+      },
+      "TransactionReference": {
+        "CustomerContext": "CyberShip Rate Request",
+        "TransactionIdentifier": "1234567890"
+      }
+    },
+    "RatedShipment": [
+      {
+        "Service": {
+          "Code": "03",
+          "Description": "UPS Ground"
+        },
+        "RatedShipmentAlert": [],
+        "BillingWeight": {
+          "UnitOfMeasurement": {
+            "Code": "LBS",
+            "Description": "Pounds"
+          },
+          "Weight": "5.0"
+        },
+        "TransportationCharges": {
+          "CurrencyCode": "USD",
+          "MonetaryValue": "15.75"
+        },
+        "ServiceOptionsCharges": {
+          "CurrencyCode": "USD",
+          "MonetaryValue": "0.00"
+        },
+        "TotalCharges": {
+          "CurrencyCode": "USD",
+          "MonetaryValue": "15.75"
+        },
+        "NegotiatedRateCharges": {
+          "TotalCharge": {
+            "CurrencyCode": "USD",
+            "MonetaryValue": "14.25"
+          }
+        },
+        "RatedPackage": [],
+        "TimeInTransit": {
+          "ServiceSummary": {
+            "Service": {
+              "Code": "03",
+              "Description": "UPS Ground"
+            },
+            "EstimatedArrival": {
+              "Arrival": {
+                "Date": "2024-01-05",
+                "Time": "17:00:00"
+              }
+            }
+          }
+        }
+      },
+      {
+        "Service": {
+          "Code": "02",
+          "Description": "UPS 2nd Day Air"
+        },
+        "RatedShipmentAlert": [],
+        "BillingWeight": {
+          "UnitOfMeasurement": {
+            "Code": "LBS",
+            "Description": "Pounds"
+          },
+          "Weight": "5.0"
+        },
+        "TransportationCharges": {
+          "CurrencyCode": "USD",
+          "MonetaryValue": "32.50"
+        },
+        "ServiceOptionsCharges": {
+          "CurrencyCode": "USD",
+          "MonetaryValue": "0.00"
+        },
+        "TotalCharges": {
+          "CurrencyCode": "USD",
+          "MonetaryValue": "32.50"
+        },
+        "NegotiatedRateCharges": {
+          "TotalCharge": {
+            "CurrencyCode": "USD",
+            "MonetaryValue": "28.75"
+          }
+        },
+        "RatedPackage": [],
+        "TimeInTransit": {
+          "ServiceSummary": {
+            "Service": {
+              "Code": "02",
+              "Description": "UPS 2nd Day Air"
+            },
+            "EstimatedArrival": {
+              "Arrival": {
+                "Date": "2024-01-03",
+                "Time": "10:30:00"
+              }
+            }
+          }
+        }
+      }
+    ]
+  }
+}
